@@ -1,5 +1,7 @@
+Details about the work on frontend that has been done.
+
  - changing the structure of folders and files
-   - preparing for Next.js 
+   - preparing for Next.js
    - creating a more understandable structure that could be used in a real implementation
  - refactor component structure
    - creating a more intuitive component structure
@@ -7,12 +9,12 @@
    - separate URL for Merchant view
    - separate URL for Client view
    - separate URL for a list of programs created with the contract
- - new frontend
-   - flow changes
-   - views changes
-   - add explanation texts
+ - new user flow
+   - app has been split into three separate pages
+   - every page has a few separate views, depending on the sing in state and loyalty program active
+ - add explanation texts
  - split logic into components
-   - separate Merchant view logic and Client view logic, as they will be separate services
+   - separate Merchant view logic and Client view logic, as they are logically separate services
  - handle Merchant view
    - Merchant not signed in
    - Merchant signed in but didn't have a loyalty program
@@ -20,6 +22,12 @@
  - handle Client view
    - loyalty program is active
    - loyalty program is not active
+   - user has account
+   - user doesn't have an account yet
  - handle Loyalty Programs view - list of created programs on the contract
  - separate and encapsulate form logic and validation
  - Buy with Tokens button is disabled if not enough tokens
+ - refactor project to NextJS
+ - add UI using tailwind css/ui
+ - starting page with the option to open Merchant or Customer pages
+ - separate Customer and Merchent views logically
