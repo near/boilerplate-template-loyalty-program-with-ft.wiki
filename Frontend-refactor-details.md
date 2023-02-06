@@ -1,1 +1,25 @@
-xxx
+ - changing the structure of folders and files
+   - preparing for Next.js 
+   - creating a more understandable structure that could be used in a real implementation
+ - refactor component structure
+   - creating a more intuitive component structure
+ - refactor routing
+   - separate URL for Merchant view
+   - separate URL for Client view
+   - separate URL for a list of programs created with the contract
+ - new frontend
+   - flow changes
+   - views changes
+   - add explanation texts
+ - split logic into components
+   - separate Merchant view logic and Client view logic, as they will be separate services
+ - handle Merchant view
+   - Merchant not signed in
+   - Merchant signed in but didn't have a loyalty program
+   - Merchant signed in and a loyalty program created
+ - handle Client view
+   - loyalty program is active
+   - loyalty program is not active
+ - handle Loyalty Programs view - list of created programs on the contract
+ - separate and encapsulate form logic and validation
+ - Buy with Tokens button is disabled if not enough tokens
