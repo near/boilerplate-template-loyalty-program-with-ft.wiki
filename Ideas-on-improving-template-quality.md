@@ -1,0 +1,6 @@
+ - add loaders
+ - add loaders to the buttons
+ - RWD
+ - fix the short account name problem
+ - separate local storage into backend and frontend
+ - fix the problem with buying when the Loyalty Program wasn't created in this browser session
